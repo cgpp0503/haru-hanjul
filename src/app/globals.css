@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F9F6F0;
+  --color-foreground: #1A1A1A;
+  --font-serif: var(--font-noto-serif-kr), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    line-height: var(--tw-leading-relaxed);
+  }
+}
