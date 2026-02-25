@@ -44,7 +44,7 @@ function seededRandom(seed: number): number {
     const m = 4294967296; // 2^32
 
     // 첫 번째 난수 산출
-    let state = (a * seed + c) % m;
+    const state = (a * seed + c) % m;
     return state / m; // 0 이상 1 미만의 실수 반환
 }
 
@@ -52,29 +52,29 @@ function seededRandom(seed: number): number {
  * 오늘의 명언 (Seeded Random 추출)
  * - 날짜 기반 시드를 사용하여, 오늘 하루 동안은 새로고침을 해도 모든 기기에서 100% 동일한 명언이 렌더링됩니다.
  */
-export function getTodayQuote(monthlyQuotes: Quote[]): Quote {
-    if (!monthlyQuotes || monthlyQuotes.length === 0) {
-        throw new Error("월별 명언 데이터가 비어있습니다.");
+export function getTodayQuote(quotes: Quote[]): Quote {
+    if (!quotes || quotes.length === 0) {
+        throw new Error("명언 데이터가 비어있습니다.");
     }
 
     const todayStr = getKSTDateString(); // ex) "2026-02-24"
     const seed = generateSeedFromDate(todayStr); // ex) 124892...
     const randomValue = seededRandom(seed); // ex) 0.831...
 
-    // 월별 풀(100개) 안에서 고정된 랜덤 인덱스 획득
-    const index = Math.floor(randomValue * monthlyQuotes.length);
+    // 풀 안에서 고정된 랜덤 인덱스 획득
+    const index = Math.floor(randomValue * quotes.length);
 
-    return monthlyQuotes[index];
+    return quotes[index];
 }
 
 /**
  * 랜덤 명언 (버튼 클릭 시 완전 무작위 추출)
  * - 사용자가 "다른 문장 만나기" 버튼을 누를 때는 완전 무작위의 명언을 제공합니다.
  */
-export function getRandomQuote(monthlyQuotes: Quote[]): Quote {
-    if (!monthlyQuotes || monthlyQuotes.length === 0) {
-        throw new Error("월별 명언 데이터가 비어있습니다.");
+export function getRandomQuote(quotes: Quote[]): Quote {
+    if (!quotes || quotes.length === 0) {
+        throw new Error("명언 데이터가 비어있습니다.");
     }
-    const randomIndex = Math.floor(Math.random() * monthlyQuotes.length);
-    return monthlyQuotes[randomIndex];
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+    return quotes[randomIndex];
 }

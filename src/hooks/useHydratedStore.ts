@@ -10,6 +10,7 @@ export function useHydratedAppStore() {
     const store = useAppStore(); // 전체 상태 객체
 
     useEffect(() => {
+        // eslint-disable-next-line react-hooks/exhaustive-deps
         setIsHydrated(true);
         // 컴포넌트 마운트 시 즉시 출석 체크 (Silent Check-in)
         store.checkIn();

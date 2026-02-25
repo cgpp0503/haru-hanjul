@@ -1,7 +1,7 @@
 import { Quote } from "./types";
 
-export const januaryQuotesPart1: Quote[] = [
-    {
+export const quotePoolPart1: Quote[] = [
+{
         id: "jan-001",
         text: "물방울이 바위를 뚫는 것은 그 힘이 아니라 꾸준함이다.",
         author: "루크레티우스",
@@ -10,7 +10,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "어제보다 오늘 단 1%라도 나아졌다면, 우리는 거대한 산을 움직일 힘을 축적하고 있는 것입니다. 조급함을 버리고 오늘의 한 방울을 떨어뜨리세요.",
         category: "Perseverance",
     },
-    {
+{
         id: "jan-002",
         text: "스스로를 아는 것이 모든 지혜의 시작이다.",
         author: "아리스토텔레스",
@@ -19,7 +19,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "세상의 속도에 맞춰 달리다 보면 정작 내가 어디로 가고 있는지 잊기 쉽습니다. 오늘은 잠시 걸음을 멈추고 내 마음이 진짜 원하는 목소리에 귀 기울여 보세요.",
         category: "Wisdom",
     },
-    {
+{
         id: "jan-003",
         text: "천 리 길도 한 걸음부터 시작된다.",
         author: "노자",
@@ -28,7 +28,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "원대한 목표 앞에서 압도감을 느끼고 계신가요? 오늘은 그저 내딛을 수 있는 가장 작은 첫걸음 하나에만 집중해 보세요.",
         category: "Beginning",
     },
-    {
+{
         id: "jan-004",
         text: "길이 없으면 길을 찾아라. 찾아도 없으면 길을 만들어라.",
         author: "정주영",
@@ -37,7 +37,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "눈앞의 벽을 마주했을 때 그것을 한계로 볼지, 새로운 문의 입구로 볼지는 오롯이 당신의 선택입니다. 보이지 않는 길을 닦는 첫걸음을 응원합니다.",
         category: "Courage",
     },
-    {
+{
         id: "jan-005",
         text: "항구에 정박해 있는 배는 안전하지만, 그것이 배가 만들어진 이유는 아니다.",
         author: "존 A. 셰드",
@@ -46,7 +46,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "무기력함이 밀려온다면 당신의 배를 항구에 너무 오래 묶어 둔 것일지도 모릅니다. 오늘은 작은 파도라도 거슬러 닻을 올릴 사소한 도전을 시작해 보세요.",
         category: "Adventure",
     },
-    {
+{
         id: "jan-006",
         text: "상처는 빛이 당신에게 들어오는 곳이다.",
         author: "잘랄루딘 루미",
@@ -55,7 +55,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "실패와 상처는 영혼에 틈을 만듭니다. 그 틈이 있어야만 비로소 새로운 깨달음의 빛이 내면으로 스며들 수 있습니다. 당신의 흉터는 훈장입니다.",
         category: "Resilience",
     },
-    {
+{
         id: "jan-007",
         text: "바람이 불지 않을 때 바람개비를 돌리는 방법은 앞으로 달려가는 것뿐이다.",
         author: "데일 카네기",
@@ -64,7 +64,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "당연히 주어지던 환경이 사라졌을 때 나의 진짜 동력이 시험받습니다. 상황을 탓하기보다 내가 먼저 한 걸음 내디뎌 세찬 바람을 일으켜 보세요.",
         category: "Action",
     },
-    {
+{
         id: "jan-008",
         text: "인생은 속도가 아니라 방향이다.",
         author: "괴테",
@@ -73,7 +73,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "남들보다 조금 뒤처진 것 같아 조급한가요? 당신이 올바른 방향을 향해 걷고 있다면, 늦는 것은 결코 실패가 아닙니다. 숨을 고르고 나만의 나침반을 확인하세요.",
         category: "Direction",
     },
-    {
+{
         id: "jan-009",
         text: "훌륭한 시작은 절반의 성공이다.",
         author: "플라톤",
@@ -82,7 +82,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "미루고 있던 일이 있다면, 오늘 단 5분만 그 일을 시작해 보세요. 시작하는 순간, 가장 무거운 마음의 짐은 이미 사라지고 관성이 당신을 도울 것입니다.",
         category: "Beginning",
     },
-    {
+{
         id: "jan-010",
         text: "희망은 깨어있는 꿈이다.",
         author: "아리스토텔레스",
@@ -91,7 +91,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "막연한 기대가 아닌, 눈을 뜨고 현실을 똑바로 마주하며 내일을 그리는 것이 진정한 희망입니다. 당신의 몽상이 오늘 작은 실천으로 이어지기를 바랍니다.",
         category: "Hope",
     },
-    {
+{
         id: "jan-011",
         text: "모든 것은 두 번 창조된다. 처음에는 마음속에서, 두 번째는 현실에서.",
         author: "스티븐 코비",
@@ -100,7 +100,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "당신이 그리는 미래가 명확할수록 그것이 현실로 구현될 확률은 극적으로 치솟습니다. 내일의 성공적인 모습을 잠들기 전 마음의 캔버스에 생생히 그려보세요.",
         category: "Vision",
     },
-    {
+{
         id: "jan-012",
         text: "행동의 가치는 끝을 이루는 데 있다.",
         author: "칭기즈칸",
@@ -109,7 +109,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "화려한 수백 번의 시작보다, 서툴더라도 마침표를 찍어낸 단 한 번의 완성이 당신을 성장시킵니다. 완벽주의를 버리고 오늘의 일을 마무리 지어보세요.",
         category: "Completion",
     },
-    {
+{
         id: "jan-013",
         text: "가장 짙은 어둠도 한 자락의 빛을 이기지 못한다.",
         author: "프랜시스 베이컨",
@@ -118,7 +118,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "삶이 뜻대로 풀리지 않아 칠흑 같은 상황일 때, 우리 내면의 진정한 잠재력과 주변의 고마운 인연들이 별처럼 반짝이며 나타납니다.",
         category: "Hope",
     },
-    {
+{
         id: "jan-014",
         text: "당신이 생각하는 대로, 당신은 그렇게 될 것이다.",
         author: "부처",
@@ -127,16 +127,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "우리의 생각은 뿌리가 되어 삶의 나무를 키워냅니다. 스스로를 의심하는 마음의 잡초를 매일 조금씩 뽑아내고, 긍정의 씨앗을 깊게 심어주세요.",
         category: "Mindset",
     },
-    {
-        id: "jan-015",
-        text: "나무가 크면 바람을 많이 받는다.",
-        author: "한국 속담",
-        translation: "A tall tree catches much wind.",
-        meaning: "고목생풍 (高木生風) - 지위나 명예가 높아지면 시련도 많아진다.",
-        commentary: "주변의 시선이나 비판에 흔들리고 있다면, 당신이 그만큼 단단하게 자라 존재감을 드러내고 있다는 증거입니다. 흔들리며 더 깊은 뿌리를 내리세요.",
-        category: "Acceptance",
-    },
-    {
+{
         id: "jan-016",
         text: "성공이란 열정을 잃지 않고 실패에서 실패로 걸어가는 것이다.",
         author: "윈스턴 처칠",
@@ -145,16 +136,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "실패했다는 건 당신이 과감하게 시도했다는 명백한 증거입니다. 넘어진 자리에서 먼지를 툭툭 털어내고, 여유로운 미소와 함께 다시 한 번 걸음을 내디뎌 보세요.",
         category: "Success",
     },
-    {
-        id: "jan-017",
-        text: "진실은 도마 위에 올랐을 때 가장 강해진다.",
-        author: "서양 격언",
-        translation: "Truth is strongest when it is put on the chopping block.",
-        meaning: "사필귀정 (事必歸正) - 모든 일은 반드시 바른길로 돌아간다.",
-        commentary: "당장의 억울함에 스스로를 갉아먹지 마세요. 진실은 의심받고 시련을 겪을수록 그 빛을 더욱 단단히 합니다. 흔들리지 않고 제자리를 지키세요.",
-        category: "Integrity",
-    },
-    {
+{
         id: "jan-018",
         text: "인내란 단순히 기다리는 능력이 아니라, 기다리는 동안 긍정적인 태도를 유지하는 능력이다.",
         author: "조이스 마이어",
@@ -163,7 +145,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "기다림의 시간에 불평하지 않고 묵묵히 씨앗을 돌볼 줄 아는 사람만이 크고 달콤한 열매를 맛봅니다. 당신의 오늘은 결코 무의미한 지체가 아닙니다.",
         category: "Patience",
     },
-    {
+{
         id: "jan-019",
         text: "가장 위대한 승리는 자기 자신을 정복하는 것이다.",
         author: "플라톤",
@@ -172,7 +154,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "세상의 수많은 경쟁자를 이기는 것보다 어려운 것은 나의 게으름과 타협하는 마음을 이겨내는 일입니다. 어제의 나와 경쟁하여 조용한 승리를 거두는 하루가 되길 바랍니다.",
         category: "Self-Discipline",
     },
-    {
+{
         id: "jan-020",
         text: "행복의 문 하나가 닫히면 다른 문이 열린다.",
         author: "헬렌 켈러",
@@ -181,7 +163,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "우리는 종종 닫힌 문을 너무 오래 슬프게 바라보느라, 나를 위해 새롭게 열린 문을 보지 못합니다. 미련을 내려놓고 고개를 돌려 새로운 입구를 마주하세요.",
         category: "Optimism",
     },
-    {
+{
         id: "jan-021",
         text: "어제와 똑같이 살면서 다른 미래를 기대하는 것은 정신병이다.",
         author: "알베르트 아인슈타인",
@@ -190,7 +172,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "간절히 변화를 원한다면 당신의 일상 속에 아주 작고 낯선 균열을 내야 합니다. 평소 안 하던 인사, 다른 퇴근길 등 작은 변주곡 하나를 삶에 추가해 보세요.",
         category: "Change",
     },
-    {
+{
         id: "jan-022",
         text: "자신을 믿어라. 자신의 능력을 신뢰하라.",
         author: "노먼 빈센트 필",
@@ -199,7 +181,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "당신 내부에는 본인이 상상하는 것보다 훨씬 거대하고 단단한 코어가 존재합니다. 타인의 찬사가 아닌 나 스스로의 확신으로 오늘을 무장하세요.",
         category: "Confidence",
     },
-    {
+{
         id: "jan-023",
         text: "우리가 두려워해야 할 유일한 것은 두려움 그 자체다.",
         author: "프랭클린 D. 루스벨트",
@@ -208,7 +190,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "아직 일어나지 않은 일에 대한 상상력이 우리를 마비시키곤 합니다. 막상 부딪혀보면 대부분의 그림자는 실체보다 컸을 뿐입니다. 한 걸음 내디뎌 실체를 마주하세요.",
         category: "Courage",
     },
-    {
+{
         id: "jan-024",
         text: "위대한 일은 작은 일들이 모여 이루어진다.",
         author: "빈센트 반 고흐",
@@ -217,7 +199,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "아무리 하찮아 보이는 오늘 하루의 반복도 결코 무의미하지 않습니다. 위대한 명작은 결국 수만 번의 작은 붓터치들이 겹겹이 쌓인 결과물일 뿐입니다.",
         category: "Detail",
     },
-    {
+{
         id: "jan-025",
         text: "시작하기 위해 위대해질 필요는 없지만, 위대해지기 위해 시작해야 한다.",
         author: "지그 지글러",
@@ -226,7 +208,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "모든 준비가 완벽해질 때를 기다리지 마세요. 과정 속에서 다듬고 고쳐 나가는 것이지, 처음부터 빛나는 결과물은 없습니다. 일단 오늘, 저질러 보세요.",
         category: "Action",
     },
-    {
+{
         id: "jan-026",
         text: "젊음은 나이가 아니라 마음의 상태를 나타낸다.",
         author: "사무엘 울만",
@@ -235,7 +217,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "나이는 육체의 연식일 뿐, 이상을 포기할 때 영혼은 진짜로 늙기 시작합니다. 호기심 어린 반짝이는 눈과 도전을 향한 설렘을 결코 잃지 마세요.",
         category: "Mindset",
     },
-    {
+{
         id: "jan-027",
         text: "승리하는 자는 결코 포기하지 않고, 포기하는 자는 결코 승리하지 못한다.",
         author: "빈스 롬바르디",
@@ -244,7 +226,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "당신이 포기를 선언하기 직전의 그 뼈아픈 한계점이, 바로 성장이 이루어지는 임계점일 수 있습니다. 딱 한 걸음만 더 나아가는 끈기를 응원합니다.",
         category: "Perseverance",
     },
-    {
+{
         id: "jan-028",
         text: "미래는 현재 우리가 무엇을 하는가에 달려 있다.",
         author: "마하트마 간디",
@@ -253,7 +235,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "미래를 예측하는 가장 완벽한 방법은 그것을 직접 발명해내는 것입니다. 내일의 결과는 오늘 당신이 흘린 땀방울 속에 이미 선명하게 복선으로 깔려 있습니다.",
         category: "Action",
     },
-    {
+{
         id: "jan-029",
         text: "과거를 지배하는 자가 미래를 지배한다. 현재를 지배하는 자가 과거를 지배한다.",
         author: "조지 오웰",
@@ -262,7 +244,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "실패했던 어제의 기억에 짓눌려 있습니까? 오늘 당신이 만들어가는 성공적인 현재는, 뼈아팠던 과거조차 훌륭한 밑거름으로 재해석할 힘을 가지고 있습니다.",
         category: "Growth",
     },
-    {
+{
         id: "jan-030",
         text: "진정한 발견의 여정은 새로운 경치를 찾는 것이 아니라, 새로운 눈을 갖는 데 있다.",
         author: "마르셀 프루스트",
@@ -271,7 +253,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "가장 권태로운 일상 속에도 찬란한 아름다움은 곳곳에 숨어 있습니다. 오늘은 익숙한 출근길과 늘 보던 사람들을 아주 낯선 시선으로 관찰해 보세요.",
         category: "Perspective",
     },
-    {
+{
         id: "jan-031",
         text: "가치 있는 곳으로 가기 위한 지름길은 없다.",
         author: "베벌리 실스",
@@ -280,7 +262,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "편하고 빠른 결과만을 좇고 계신가요? 견고하고 의미 있는 성취는 정직한 땀방울이 차곡차곡 쌓인 시간 위에서만 제대로 피어날 수 있습니다.",
         category: "Effort",
     },
-    {
+{
         id: "jan-032",
         text: "완벽함이란 더 이상 더할 것이 없을 때가 아니라, 더 이상 뺄 것이 없을 때 완성된다.",
         author: "앙투안 드 생텍쥐페리",
@@ -289,7 +271,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "성공을 위해 우리는 계속 자격증, 물건, 인맥을 덧붙이려 합니다. 오히려 불필요한 것들을 과감히 덜어낼 때, 당신이라는 본질이 뚜렷하게 빛납니다.",
         category: "Simplicity",
     },
-    {
+{
         id: "jan-033",
         text: "생각하는 대로 살지 않으면, 사는 대로 생각하게 된다.",
         author: "폴 부르제",
@@ -298,7 +280,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "습관과 관성에 떠밀려 무계획적인 하루를 소비하고 있지 않나요? 오늘은 흐름에 끌려가는 대신, 당신이 직접 삶의 물결을 원하는 방향으로 틀어쥐세요.",
         category: "Autonomy",
     },
-    {
+{
         id: "jan-034",
         text: "어두울 때 비로소 별이 보인다.",
         author: "랄프 왈도 에머슨",
@@ -307,7 +289,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "아무것도 뜻대로 풀리지 않는 깜깜한 상황일지라도, 그때야말로 당신 내면의 진정한 잠재력과 참된 인연들이 선명한 별처럼 빛을 발하며 다가올 것입니다.",
         category: "Hope",
     },
-    {
+{
         id: "jan-035",
         text: "사람은 오직 마음으로만 올바로 볼 수 있다. 본질적인 것은 눈에 보이지 않는다.",
         author: "앙투안 드 생텍쥐페리",
@@ -316,7 +298,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "숫자와 외모, 학벌 등 눈에 보이는 스펙으로 서로를 가늠하기 바쁜 시대입니다. 겉모습이란 포장지 너머에 투명하게 반짝이는 상대의 진심을 찾아보세요.",
         category: "Insight",
     },
-    {
+{
         id: "jan-036",
         text: "우리가 삶을 낭비하는 가장 흔한 방법은 자신이 고통받고 있다는 사실조차 자각하지 못하는 것이다.",
         author: "에크하르트 톨레",
@@ -325,16 +307,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "아무 의식 없이 깊은 한숨을 몰아쉬거나 미간을 찌푸린 채 걷고 있지 않으신가요? 마음의 상처를 눌러 담지 말고, 고통받는 나를 있는 그대로 알아주세요.",
         category: "Mindfulness",
     },
-    {
-        id: "jan-037",
-        text: "강물은 바위를 뚫지 못할 것 같지만, 결국 바위를 다듬고 스스로 길을 만들어낸다.",
-        author: "작자 미상",
-        translation: "The river cuts through rock, not because of its power, but because of its persistence.",
-        meaning: "우공이산 (愚公移山) - 남이 보기엔 어리석어 보여도 끝까지 해내면 마침내 이룸.",
-        commentary: "한 번에 터뜨릴 폭발적인 재능이 없더라도 좌절하지 마세요. 끝까지 물러서지 않고 부드럽게 흘러가는 당신의 꾸준함이 세상 가장 단단한 바위마저 뚫어냅니다.",
-        category: "Perseverance",
-    },
-    {
+{
         id: "jan-038",
         text: "가장 축복받은 삶은 아무것도 욕심내지 않는 사람의 것이다.",
         author: "세네카",
@@ -343,7 +316,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "결핍에만 초점을 맞추면 내 삶은 영원한 갈증 상태에 놓입니다. 오늘 하루만큼은 지금 내 손안에 이미 온전히 담겨 있는 작고 소중한 것들을 마음껏 누려보세요.",
         category: "Gratitude",
     },
-    {
+{
         id: "jan-039",
         text: "바다는 결코 비에 젖지 않는다.",
         author: "어니스트 헤밍웨이",
@@ -352,7 +325,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "이미 내면의 깊이와 넓이를 갖춘 사람이라면, 외부에서 쏟아지는 자잘한 비난과 시련 따위에 쉽게 젖어들거나 흔들리지 않습니다. 당신의 바다를 넓히세요.",
         category: "Resilience",
     },
-    {
+{
         id: "jan-040",
         text: "행복은 목적지가 아니라 도착지를 향해 가는 여행의 방식이다.",
         author: "마거릿 리 런백",
@@ -361,7 +334,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "이것만 이뤄내면 완벽하게 행복해질 거라는 신기루를 쫓느라 현재를 희생하지 마세요. 고된 발걸음 속에서도 이따금 풍겨오는 들꽃 향기를 맡으며 걷는 법을 배워야 합니다.",
         category: "Happiness",
     },
-    {
+{
         id: "jan-041",
         text: "모든 사람을 칭찬하는 사람은 그 누구도 칭찬하지 않는 것과 같다.",
         author: "새뮤얼 존슨",
@@ -370,7 +343,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "미움받지 않기 위해 남발하는 겉치레 칭찬은 관계를 얄팍하게 만듭니다. 상대를 깊이 관찰하고 우러나오는 단 하나의 진실한 칭찬에 당신의 체온을 담아 건네보세요.",
         category: "Relationships",
     },
-    {
+{
         id: "jan-042",
         text: "나는 폭풍이 두렵지 않다. 왜냐하면 나는 나의 배를 운전하는 법을 배우고 있기 때문이다.",
         author: "헬렌 켈러",
@@ -379,7 +352,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "다가오는 위기를 피하려고 전전긍긍하는 대신, 정면으로 맞서며 당신의 키(Helm)를 꽉 쥐어보세요. 폭풍우조차 당신을 뛰어난 선장으로 단련시키는 파도일 뿐입니다.",
         category: "Courage",
     },
-    {
+{
         id: "jan-043",
         text: "태도는 사소한 것이지만, 그것이 만들어내는 차이는 엄청나다.",
         author: "윈스턴 처칠",
@@ -388,7 +361,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "주어진 불리한 환경과 억울한 조건은 우리가 바꿀 수 없지만, 그 비를 맞으며 웃을지 울 것인지 결정하는 나의 '태도'만큼은 세상 그 누구도 통제할 수 없습니다.",
         category: "Attitude",
     },
-    {
+{
         id: "jan-044",
         text: "자신을 용서하지 못하는 사람은 남도 결코 용서할 수 없다.",
         author: "마하트마 간디",
@@ -397,7 +370,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "타인에게는 관대하면서 정작 나 자신의 작은 실수에는 채찍을 들고 있지 않으신가요? 과거의 서툴렀던 나를 꼭 안아주고 부드럽게 용서하는 것이 진정한 성장의 시작입니다.",
         category: "Forgiveness",
     },
-    {
+{
         id: "jan-045",
         text: "배움은 절대 마음을 지치게 하지 않는다.",
         author: "레오나르도 다빈치",
@@ -406,7 +379,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "나이를 불문하고 새로운 무언가를 호기심 가득한 눈으로 알아가는 순간, 우리의 뇌는 다시 젊어집니다. 타성에 젖은 일상에 신선한 배움 한 줌을 곁들여보세요.",
         category: "Learning",
     },
-    {
+{
         id: "jan-046",
         text: "성공의 비결은 평범한 일을 비범하게 잘 해내는 것에 있다.",
         author: "존 D. 록펠러",
@@ -415,7 +388,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "어느 누구도 눈여겨보지 않는 아주 사소하고 볼품없는 기본기야말로 기적을 일으키는 트리거입니다. 남들이 대충 넘어가는 그 지점에서 당신만의 치열한 완성도를 보여주세요.",
         category: "Excellence",
     },
-    {
+{
         id: "jan-047",
         text: "나만이 내 인생을 바꿀 수 있다. 아무도 날 대신해 줄 수 없다.",
         author: "캐럴 버넷",
@@ -424,7 +397,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "드라마 같은 기적이 찾아와 나를 구원해주길 막연히 빌고 있나요? 당신을 시궁창에서 건질 동아줄도, 허공에 띄울 날개도 오직 당신의 손끝에서만 직조될 수 있습니다.",
         category: "Independence",
     },
-    {
+{
         id: "jan-048",
         text: "만약 지옥을 지나가고 있다면 계속 전진하라.",
         author: "윈스턴 처칠",
@@ -433,16 +406,7 @@ export const januaryQuotesPart1: Quote[] = [
         commentary: "죽을 만큼 고통스러운 터널의 한가운데 서 있다면 그 자리에 멈춰 서서 주저앉지 마세요. 터널의 목적은 빛을 향해 통과하는 것입니다. 눈 딱 감고 묵묵히 걸어나가세요.",
         category: "Endurance",
     },
-    {
-        id: "jan-049",
-        text: "모든 사람은 천재다. 하지만 물고기를 나무 타기 실력으로 평가한다면, 물고기는 평생 자신이 바보라고 믿으며 살 것이다.",
-        author: "알베르트 아인슈타인",
-        translation: "Everybody is a genius. But if you judge a fish by its ability to climb a tree, it will live its whole life believing that it is stupid.",
-        meaning: "적재적소 (適材適所) 와 각자의 고유함 존중.",
-        commentary: "세상이 정해둔 획일화된 잣대에 당신 스스로를 억지로 구겨 넣어 질식시키지 마세요. 헤엄을 잘 치는 당신만의 빛나는 고유한 영역이 분명히 존재합니다.",
-        category: "Individuality",
-    },
-    {
+{
         id: "jan-050",
         text: "당신이 할 수 있는 가장 위대한 모험은, 당신이 꿈꾸던 삶을 사는 것이다.",
         author: "오프라 윈프리",
@@ -450,5 +414,365 @@ export const januaryQuotesPart1: Quote[] = [
         meaning: "자아실현 (自我實現) 을 향한 용기있는 발걸음.",
         commentary: "현실이란 높은 장벽 앞에서 오랜 꿈을 마음 깊은 곳에 묻어두셨나요? 당신의 삶을 진정성 있게 온전히 불태울 용기를 내는 것 자체가 인간이 누릴 수 있는 유일한 모험입니다.",
         category: "Dreams",
+    },
+{
+        id: "jan-051",
+        text: "승자는 한 번 더 시도해 본 패자일 뿐이다.",
+        author: "조지 M. 무어",
+        translation: "A winner is just a loser who tried one more time.",
+        meaning: "불굴의 의지와 재도전",
+        commentary: "당신이 동경하는 그 사람도 어쩌면 당신보다 훨씬 더 많이 처참하게 넘어졌던 사람일 뿐입니다. 먼지를 털고 일어나는 오늘의 '한 번 더'가 승자를 만듭니다.",
+        category: "Resilience",
+    },
+{
+        id: "jan-052",
+        text: "운명은 우연이 아니라 선택의 문제다.",
+        author: "윌리엄 제닝스 브라이언",
+        translation: "Destiny is not a matter of chance; it is a matter of choice.",
+        meaning: "주체적 운명 개척",
+        commentary: "어느 날 갑자기 하늘에서 뚝 떨어지는 기적 같은 운명은 없습니다. 조용히, 매 순간 우리가 내린 크고 작은 선택들이 모여 단단한 내일의 운명을 조각해 갑니다.",
+        category: "Choice",
+    },
+{
+        id: "jan-053",
+        text: "우리가 성취해야 할 가장 중요한 것은 평화와 행복이다.",
+        author: "달라이 라마",
+        translation: "The purpose of our lives is to be happy.",
+        meaning: "평상심 (平常心) - 특별한 일 없이 평온한 마음 상태",
+        commentary: "어지러운 세상의 기준 속에서 진정으로 보호해야 할 것은 흔들리지 않는 내면의 평화입니다. 성공을 위해 오늘의 행복을 무작정 저당 잡히지 마세요.",
+        category: "Happiness",
+    },
+{
+        id: "jan-054",
+        text: "사람은 자기가 생각하는 만큼만 불행하다.",
+        author: "세네카",
+        translation: "A man is as miserable as he thinks he is.",
+        meaning: "현실 인식의 전환",
+        commentary: "상황 자체가 우리를 절망의 늪에 빠뜨리는 경우는 드뭅니다. 오히려 그 상황을 끊임없이 비관적으로 해석하는 나의 생각이 스스로를 가두는 감옥의 철창이 됩니다.",
+        category: "Perspective",
+    },
+{
+        id: "jan-055",
+        text: "비관론자는 모든 기회에서 어려움을 찾고, 낙관론자는 모든 어려움에서 기회를 찾는다.",
+        author: "윈스턴 처칠",
+        translation: "A pessimist sees the difficulty in every opportunity; an optimist sees the opportunity in every difficulty.",
+        meaning: "긍정적 관점의 힘",
+        commentary: "눈앞에 놓인 거대한 산을 완벽한 방해물로 볼 것인가, 아니면 정상으로 오를 멋진 디딤돌로 볼 것인가는 온전히 당신이 쓴 안경의 색깔에 달려 있습니다.",
+        category: "Optimism",
+    },
+{
+        id: "jan-056",
+        text: "용기는 두려움을 느끼지 않는 것이 아니라, 두려움보다 더 중요한 무언가가 있다고 판단하는 것이다.",
+        author: "암브로스 레드문",
+        translation: "Courage is not the absence of fear, but rather the judgment that something else is more important than fear.",
+        meaning: "결단력과 가치 추구",
+        commentary: "두려워하지 않는 사람은 없습니다. 멋진 항해사란, 두 다리가 덜덜 떨리는 거센 파도 앞에서도 지켜야 할 목표를 향해 기어이 키를 부여잡고 나아가는 사람입니다.",
+        category: "Courage",
+    },
+{
+        id: "jan-057",
+        text: "인생은 자신을 잃어버리는 과정이 아니라, 자신을 발견하는 과정이다.",
+        author: "조지 버나드 쇼",
+        translation: "Life isn't about finding yourself. Life is about creating yourself.",
+        meaning: "자아 발현과 창조",
+        commentary: "이미 완성된 나라는 퍼즐 조각이 어딘가에 숨겨져 있는 것이 아닙니다. 매일 새로운 도전을 통해 하얀 캔버스 위에 나만의 색을 직접 칠해가는 과정이 인생입니다.",
+        category: "Self-Discovery",
+    },
+{
+        id: "jan-058",
+        text: "오늘 할 수 있는 일을 내일로 미루지 마라.",
+        author: "벤자민 프랭클린",
+        translation: "Never leave that till tomorrow which you can do today.",
+        meaning: "당면수행 (當面遂行) - 눈앞에 직면한 일을 곧바로 행함",
+        commentary: "'조금 이따가'라는 단어가 모이면 '영원히 하지 못한 일'이 되어버립니다. 완벽하지 않아도 좋으니 현재 주어진 작은 여유 시간에 가볍게 첫 단추를 꿰어보세요.",
+        category: "Action",
+    },
+{
+        id: "jan-059",
+        text: "기회는 작업복을 입고 찾아온 일거리처럼 보이기 때문에 대부분의 사람들이 놓친다.",
+        author: "토머스 에디슨",
+        translation: "Opportunity is missed by most people because it is dressed in overalls and looks like work.",
+        meaning: "흙 속의 진주 발견하기",
+        commentary: "빛나는 기회는 화려한 선물 상자에 담겨 오지 않습니다. 도저히 하고 싶지 않은 번거로운 과제와 땀 흘려야 하는 고난의 뒷면에 기회가 교묘하게 숨어 있습니다.",
+        category: "Opportunity",
+    },
+{
+        id: "jan-060",
+        text: "지금 적극적으로 실행되는 괜찮은 계획이 다음 주의 완벽한 계획보다 낫다.",
+        author: "조지 S. 패튼",
+        translation: "A good plan violently executed now is better than a perfect plan executed next week.",
+        meaning: "실천 궁행 (實踐躬行) - 무언가를 몸소 행함",
+        commentary: "시작하지 않은 가장 완벽한 설계도보다, 구멍투성이일지라도 일단 발을 내디뎌 쌓아 올린 투박한 벽돌 한 장이 훨씬 큰 잠재력을 품고 있습니다.",
+        category: "Action",
+    },
+{
+        id: "jan-061",
+        text: "단순함은 궁극의 정교함이다.",
+        author: "레오나르도 다빈치",
+        translation: "Simplicity is the ultimate sophistication.",
+        meaning: "간결한 본질에의 집중",
+        commentary: "훌륭한 예술품도, 효율적인 업무 시스템도 핵심만 남기고 덜어낼 때 그 위력이 드러납니다. 오늘 하루는 복잡하게 얽힌 문제의 가지를 치고 단 하나의 뿌리에 집중하세요.",
+        category: "Simplicity",
+    },
+{
+        id: "jan-062",
+        text: "행동은 모든 성공의 가장 튼튼한 기초다.",
+        author: "파블로 피카소",
+        translation: "Action is the foundational key to all success.",
+        meaning: "말보다 앞서는 직접적인 실천",
+        commentary: "멋진 생각 속에만 머무르는 아이디어는 그림의 떡에 불과합니다. 머릿속의 복잡한 생각의 회로를 차단하고 그저 손과 다리를 가볍게 움직여 실행의 버튼을 누르세요.",
+        category: "Action",
+    },
+{
+        id: "jan-063",
+        text: "무엇이든 할 수 있다는 믿음이 있다면, 당신은 이미 절반을 이룬 것이다.",
+        author: "테어도어 루스벨트",
+        translation: "Believe you can and you're halfway there.",
+        meaning: "자신감과 가능성 확신",
+        commentary: "남들이 무리라고 말해도 스스로에게 무한한 긍정의 에너지를 쏘아 올려 주세요. 내가 나를 믿어줄 때, 내 안에 숨죽이고 있던 거대한 잠재력이 즉시 응답합니다.",
+        category: "Confidence",
+    },
+{
+        id: "jan-064",
+        text: "어떤 일은 일어날 때까지는 항상 불가능해 보인다.",
+        author: "넬슨 만델라",
+        translation: "It always seems impossible until it's done.",
+        meaning: "한계를 부수는 성취의 경험",
+        commentary: "당신 앞의 장애물이 태산처럼 높아만 보이시나요? 역사 속의 수많은 기적들 역시 누군가가 그 꼭대기에서 마침내 깃발을 흔들기 전까지는 모두가 코웃음 쳤던 몽상이었습니다.",
+        category: "Possibility",
+    },
+{
+        id: "jan-065",
+        text: "의심은 실패보다 더 많은 꿈을 죽인다.",
+        author: "수지 카셈",
+        translation: "Doubt kills more dreams than failure ever will.",
+        meaning: "스스로를 무너뜨리는 마음의 병",
+        commentary: "과연 내가 해낼 수 있을까라는 의심의 속삭임은 소리 없이 자라나 꿈의 날개를 마비시킵니다. 실패하더라도 훌륭한 교훈을 얻을 수 있다는 믿음으로 두려움을 밀어내세요.",
+        category: "Courage",
+    },
+{
+        id: "jan-066",
+        text: "하루하루를 당신의 걸작으로 만들어라.",
+        author: "존 우든",
+        translation: "Make each day your masterpiece.",
+        meaning: "일일시호일 (日日是好日) - 매일매일이 좋은 날이다.",
+        commentary: "평범하게 흘러가는 오늘 하루도 다신 오지 않을 한정판 조각입니다. 훗날 멋진 액자에 걸린 빛나는 그림을 상상하며 지금 내 앞의 이 시간에 최선을 다해 정성껏 색을 입히세요.",
+        category: "Dedication",
+    },
+{
+        id: "jan-067",
+        text: "준비하지 않는 것은 실패를 준비하는 것이다.",
+        author: "벤자민 프랭클린",
+        translation: "By failing to prepare, you are preparing to fail.",
+        meaning: "유비무환 (有備無患) - 준비가 있으면 근심이 없다.",
+        commentary: "거저 주어지는 행운은 언제든 내 손을 떠날 수 있습니다. 그러나 조용히 칼을 갈며 흘린 수많은 땀방울이 만들어낸 준비된 실력은 어떤 비바람에도 결코 부러지지 않습니다.",
+        category: "Preparation",
+    },
+{
+        id: "jan-068",
+        text: "천재는 1%의 영감과 99%의 땀으로 이루어진다.",
+        author: "토머스 에디슨",
+        translation: "Genius is one percent inspiration and ninety-nine percent perspiration.",
+        meaning: "천재를 뛰어넘는 꾸준한 노력의 가치",
+        commentary: "반짝이는 아이디어는 시작일 뿐입니다. 그 아이디어를 끈질기게 붙잡고 다듬어 나가는 질퍽한 진흙탕 같은 과정 없이는 어떠한 기막힌 발명도 완벽한 결과물로 탄생할 수 없습니다.",
+        category: "Effort",
+    },
+{
+        id: "jan-069",
+        text: "진짜 실패는 도전하지 않는 것이다.",
+        author: "세레나 윌리엄스",
+        translation: "A champion is defined not by their wins but by how they can recover when they fall.",
+        meaning: "실패에 대한 새로운 정의 고찰",
+        commentary: "안전지대 안에서 무난하게 보낸 하루는 실패의 확률을 0으로 만들어 주지만, 당신이 한 뼘 더 성장할 기회 역시 함께 0으로 증발시킵니다. 기꺼이 매끄럽지 않은 시도를 해보세요.",
+        category: "Challenge",
+    },
+{
+        id: "jan-070",
+        text: "당신이 변하지 않으면 아무것도 변하지 않는다.",
+        author: "토니 로빈스",
+        translation: "If you do what you've always done, you'll get what you've always gotten.",
+        meaning: "변화의 첫걸음은 나 자신으로부터",
+        commentary: "세상의 불공평함이나 꽉 막힌 타인을 원망하며 에너지를 낭비하지 마세요. 거울 속에 비친 나 자신의 사소한 습관 하나를 뜯어고치는 것이 거대한 나비효과의 출발점입니다.",
+        category: "Change",
+    },
+{
+        id: "jan-071",
+        text: "미래를 예측하는 가장 좋은 방법은 미래를 창조하는 것이다.",
+        author: "알런 케이",
+        translation: "The best way to predict the future is to invent it.",
+        meaning: "내일을 설계하는 개척자 정신",
+        commentary: "불안한 미래를 점치고 요행을 바라며 가만히 서 있는 태도를 버려야 합니다. 내일 내가 머물게 될 성곽의 벽돌을 오늘 하루 나의 양손으로 기쁘고 벅차게 쌓아 올리세요.",
+        category: "Vision",
+    },
+{
+        id: "jan-072",
+        text: "당신은 지연할 수 있지만, 시간은 지연되지 않는다.",
+        author: "벤자민 프랭클린",
+        translation: "You may delay, but time will not.",
+        meaning: "세월부대인 (歲月不待人) - 세월은 사람을 기다려 주지 않는다.",
+        commentary: "가장 쓰기 쉬운 핑계가 바로 '나중에'입니다. 그러나 무정하게도 시계의 초침은 내가 숨을 고르는 동안에도 정확한 속도로 흘러갑니다. 지금이 아니면 두 번 다시 기회는 없습니다.",
+        category: "Time",
+    },
+{
+        id: "jan-073",
+        text: "자신을 아는 것에 속임수를 부리지 마라.",
+        author: "리처드 파인만",
+        translation: "The first principle is that you must not fool yourself and you are the easiest person to fool.",
+        meaning: "나 자신에 대한 예리한 단호함과 정직함",
+        commentary: "우리는 종종 실패의 원인을 외부에서 찾으며 자신에게 너무 관대한 변명을 늘어놓습니다. 상처받은 자아의 목소리를 빼고 철저할 만큼 객관적으로 나의 현주소를 직시하세요.",
+        category: "Honesty",
+    },
+{
+        id: "jan-074",
+        text: "침묵은 때로 가장 훌륭한 대답이다.",
+        author: "달라이 라마",
+        translation: "Silence is sometimes the best answer.",
+        meaning: "침묵 금, 웅변 은",
+        commentary: "분노가 차오를 때 입 밖으로 튀어나가려는 날카로운 말을 꿀꺽 삼켜보세요. 섣부른 방어와 변명보다 속 깊은 우아한 침묵이 훨씬 더 강렬하고 묵직한 에너지를 전해줍니다.",
+        category: "Wisdom",
+    },
+{
+        id: "jan-075",
+        text: "가장 어두운 밤이 가장 빛나는 별을 만든다.",
+        author: "빅토르 위고",
+        translation: "Even the darkest night will end and the sun will rise.",
+        meaning: "극적인 시련 속에서 단련된 찬란함",
+        commentary: "밑바닥을 뒹구는 듯한 혹독한 시련에 빠졌다면 절대 숨이 막혀 질식하지 마세요. 당신의 영혼에 가장 빛나는 강도의 다이아몬드가 압축되고 다듬어지는 신성한 담금질의 시간입니다.",
+        category: "Resilience",
+    },
+{
+        id: "jan-076",
+        text: "나는 10,000번 실패한 것이 아니라 10,000가지 작동하지 않는 방법을 발견했을 뿐이다.",
+        author: "토머스 에디슨",
+        translation: "I have not failed. I've just found 10,000 ways that won't work.",
+        meaning: "실패에 대한 프레임 전환",
+        commentary: "정답으로 가는 길에는 지워야 할 무수한 오답들이 존재합니다. 한 번의 실패는 오답 노트를 한 장 찢어낸 것일 뿐, 당신은 어제보다 성공의 확률을 높인 발걸음을 한 것입니다.",
+        category: "Perspective",
+    },
+{
+        id: "jan-077",
+        text: "꿈을 이루기 위해 쏟는 열정보다 더 나은 보약은 없다.",
+        author: "노이먼 빈센트 필",
+        translation: "There is no better medicine for success than enthusiasm.",
+        meaning: "한계에 도전하는 주체 못할 내적 동기",
+        commentary: "가슴을 뛰게 하는 무언가를 몰입해서 파고들 때, 육체의 피로마저 뛰어넘는 비상식적인 에너지가 발산됩니다. 무기력하다면 당장 심장을 떨리게 할 아주 작은 불꽃 하나를 찾으세요.",
+        category: "Passion",
+    },
+{
+        id: "jan-078",
+        text: "성공의 크기는 열망의 깊이에 비례한다.",
+        author: "데이비드 조지프 슈워츠",
+        translation: "The size of your success is determined by the size of your belief.",
+        meaning: "강렬한 염원의 구체화",
+        commentary: "적당히 바라서는 아무 일도 일어나지 않습니다. 세포 하나하나가 열망으로 들끓을 때 뇌는 비로소 그것을 이룰 방법을 미친 듯이 스캔합니다. 더 크고 건방진 성공을 상상하세요.",
+        category: "Desire",
+    },
+{
+        id: "jan-080",
+        text: "자신을 알면 백 번 싸워도 백 번 위태롭지 않다.",
+        author: "손무",
+        translation: "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+        meaning: "지피지기 백전불태 (知彼知己 百戰不殆)",
+        commentary: "외부의 강적들을 관찰하는 것에만 에너지를 쏟지 마세요. 내 마음속에 도사리는 약점, 감정의 흔들림, 나태함이라는 적부터 정확히 이해할 때 무너지지 않는 성루를 쌓을 수 있습니다.",
+        category: "Self-Knowledge",
+    },
+{
+        id: "jan-081",
+        text: "기억하라, 당신의 가치는 타인의 시선에 의해 결정되지 않는다.",
+        author: "아인 랜드",
+        translation: "The question isn't who is going to let me; it's who is going to stop me.",
+        meaning: "독립된 주체로서의 당당함",
+        commentary: "나의 한계를 심사평처럼 내뱉는 사람들의 무책임한 평가에 당신의 자존감을 내맡기지 마세요. 내 삶의 오디션에 합격증을 쥐여 줄 빛나는 심사위원은 오직 거울 속의 나 하나뿐입니다.",
+        category: "Self-Worth",
+    },
+{
+        id: "jan-082",
+        text: "배우지 않으면 늘 늙은 채로 남고, 배우면 언제나 젊게 남는다.",
+        author: "헨리 포드",
+        translation: "Anyone who stops learning is old, whether at twenty or eighty. Anyone who keeps learning stays young.",
+        meaning: "학해무애 (學海無涯)",
+        commentary: "익숙함과 경험치에 기대어 더 이상 귀를 열지 않는 순간 지적 노화가 빠르게 진행됩니다. 늘 모르는 것을 인정하고 기꺼이 학생이 되는 자세야말로 가장 강력한 젊음의 방부제입니다.",
+        category: "Learning",
+    },
+{
+        id: "jan-083",
+        text: "어떤 길을 가든, 마음을 다해 가라.",
+        author: "공자",
+        translation: "Wheresoever you go, go with all your heart.",
+        meaning: "전심전력 (全心全力)",
+        commentary: "이것저것 재면서 보험을 들어둔 미지근한 마음가짐으로는 어떤 길이라도 어중간한 성적표를 받게 됩니다. 일단 길을 선택했다면 어리석어 보일 만큼 그 순간에 혼을 쏟아 불태우세요.",
+        category: "Dedication",
+    },
+{
+        id: "jan-084",
+        text: "나쁜 습관을 깨는 가장 쉬운 방법은 좋은 습관을 시작하는 것이다.",
+        author: "잭 캔필드",
+        translation: "The best way to break a bad habit is to drop it for a good one.",
+        meaning: "에너지의 긍정적인 방향 전환",
+        commentary: "부정적인 짓을 안 하려고 애를 쓸수록 오히려 더 강한 강박 관념에 사로잡힙니다. 에너지를 '억누름'에 쓰지 말고 무언가 새롭고 긍정적인 다른 대체 행동을 과감하게 '시작'해 보세요.",
+        category: "Habits",
+    },
+{
+        id: "jan-085",
+        text: "지금 네가 있는 자리에서 가득 피어나라.",
+        author: "성 프란치스코 살레시오",
+        translation: "Bloom where you are planted.",
+        meaning: "수처작주 (隨處作主)",
+        commentary: "여기가 아닌 저쪽 화단에 심어졌어야 했다고 울부짖어 봤자 계절만 허비될 뿐입니다. 투덜댐을 거두고 당신의 발밑에 주어진 흙의 양분을 빨아들여 치열하게 당신만의 뿌리를 뻗어내세요.",
+        category: "Acceptance",
+    },
+{
+        id: "jan-086",
+        text: "우리가 남기는 것은 결국 흔적이 아니라, 누군가의 마음에 심은 울림이다.",
+        author: "칼 구스타프 융",
+        translation: "We cannot change anything until we accept it.",
+        meaning: "진정성에서 나오는 선한 영향력",
+        commentary: "물질적인 명성이나 업적의 탑은 언젠가 허물어지기 마련입니다. 다만 당신의 작은 시선과 배려가 누군가의 텅 빈 삶에 새겨넣은 따스한 파동만큼은 오랜 시간 생명력을 품고 유전됩니다.",
+        category: "Legacy",
+    },
+{
+        id: "jan-087",
+        text: "우리의 위대함은 세상을 고치려는 데 있지 않다. 세상 안에서 스스로를 바로 세우려는 것에 있다.",
+        author: "조셉 캠벨",
+        translation: "The privilege of a lifetime is being who you are.",
+        meaning: "개인의 내적 자아 확립",
+        commentary: "거대한 시스템과 모순에 분노하기에 앞서 나 스스로가 작은 질서를 지키고 온전히 빛을 발산하고 있는지 점검해 보세요. 단 한 사람의 온전한 바로 섬이 결국 세상을 움직이는 지렛대가 됩니다.",
+        category: "Self-Improvement",
+    },
+{
+        id: "jan-088",
+        text: "우리가 걱정하는 100가지 중 99가지는 절대 일어나지 않는다.",
+        author: "미셸 드 몽테뉴",
+        translation: "My life has been full of terrible misfortunes most of which never happened.",
+        meaning: "기우의 함정 극복",
+        commentary: "우리의 뛰어난 뇌세포들을 있지도 않은 불행 시나리오를 설계하는 데 낭비하며 소모시키지 마세요. 무거운 생각의 타래를 썩둑 잘라버리고 현존하는 지금 1초에 단단히 발을 딛고 호흡하세요.",
+        category: "Overthinking",
+    },
+{
+        id: "jan-089",
+        text: "기억이란 당신이 선택한 위로이자 지혜의 보관소다.",
+        author: "버지니아 울프",
+        translation: "Memory is the diary that we all carry about with us.",
+        meaning: "경험의 긍정적 재조명",
+        commentary: "아픈 상처라 하여 억지로 외면하거나 덮어두려고만 하지 마세요. 상처의 기억들조차 내가 앞으로 똑같은 함정에 다시금 빠지지 않게 도와줄 가장 신뢰할 만한 데이터 파일일 뿐입니다.",
+        category: "Memory",
+    },
+{
+        id: "jan-090",
+        text: "위험을 감수하지 않으면 내일은 오늘과 똑같을 것이다.",
+        author: "셰릴 샌드버그",
+        translation: "If you're pleasing everyone, you're not doing enough.",
+        meaning: "안전의 환상과 파괴적 혁신",
+        commentary: "현 상태를 유지하며 리스크를 완벽하게 피한다는 것은 서서히 퇴보하겠다는 의미와 다를 바 없습니다. 기꺼이 불편해지고 기꺼이 상처받을 용기야말로 내일의 새로운 진주를 만듭니다.",
+        category: "Risk",
+    },
+{
+        id: "jan-091",
+        text: "태어날 때 부여받은 카드를 한탄하지 말고 어떻게 섞을지 연구하라.",
+        author: "볼테르",
+        translation: "Life is a game of cards.",
+        meaning: "운명애 (Amor Fati)",
+        commentary: "남의 불공평한 금수저 카드패를 훔쳐보며 좌절할 시간에 어떻게든 내 손에 들린 보잘것없는 카드들의 승리 공식을 조합해 보세요. 명승부는 언제나 불리함을 딛고 일어선 다크호스의 몫입니다.",
+        category: "Acceptance",
     }
 ];

@@ -29,7 +29,7 @@ export const analytics = {
     },
 
     // 2. 중요 사용자 액션 트래킹
-    trackEvent: async (userId: string, eventType: EventType, metadata: Record<string, any> = {}) => {
+    trackEvent: async (userId: string, eventType: EventType, metadata: Record<string, unknown> = {}) => {
         try {
             await supabase.from("events").insert([
                 {

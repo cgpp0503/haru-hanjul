@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useHydratedAppStore } from "@/hooks/useHydratedStore";
 import { useAppStore } from "@/store/useAppStore";
 import { useShare } from "@/hooks/useShare";
-import { getTodayQuote, getRandomQuote } from "@/utils/quoteUtils";
+import { getRandomQuote } from "@/utils/quoteUtils";
 import { allQuotes } from "@/constants/quotes";
 import { Quote } from "@/constants/quotes/types";
 
@@ -16,29 +16,66 @@ export default function Home() {
 
   const [isExpanded, setIsExpanded] = useState(false);
   const [quote, setQuote] = useState<Quote | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
   const quoteRef = useRef<HTMLDivElement>(null);
 
-  // Hydration 처리가 끝난 후 클라이언트 측에서 명언을 확정합니다. (Seeded Random)
+  // 현재 KST(한국 표준시) 날짜 문자열 반환 (예: "2026-02-25")
+  const getTodayDateString = () => {
+    const kst = new Date(new Date().getTime() + 9 * 3600000);
+    return kst.toISOString().split("T")[0];
+  };
+
   useEffect(() => {
-    if (isHydrated) {
-      // 1. 페이지 로드 시에는 항상 '오늘의 명언' (KST 날짜 시드 랜덤) 고정 제공
-      setQuote(getTodayQuote(allQuotes));
-    }
+    if (!isHydrated) return;
+
+    const fetchDailyQuote = () => {
+      try {
+        const todayStr = getTodayDateString();
+        const storedData = localStorage.getItem("dailyQuote");
+
+        // [조건 A] 저장된 날짜가 오늘 날짜와 정확히 일치한다면
+        if (storedData) {
+          const parsedData = JSON.parse(storedData);
+          if (parsedData.date === todayStr && parsedData.quote) {
+            setQuote(parsedData.quote);
+            setIsLoading(false);
+            return;
+          }
+        }
+
+        // [조건 B] 비어있거나 날짜가 다르다면 전체 풀에서 랜덤 추출
+        const newQuote = getRandomQuote(allQuotes);
+
+        // localStorage에 덮어쓰기
+        localStorage.setItem("dailyQuote", JSON.stringify({
+          date: todayStr,
+          quote: newQuote
+        }));
+
+        setQuote(newQuote);
+      } catch (error) {
+        console.error("Failed to load or save daily quote:", error);
+        // 에러 발생 시 폴백으로 무작위 명언 할당
+        setQuote(getRandomQuote(allQuotes));
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    fetchDailyQuote();
   }, [isHydrated]);
 
   const handleRandomPick = () => {
     setIsExpanded(false);
-    // Framer Motion AnimatePresence가 자연스럽게 작동하도록 잠시 비웠다가 갱신
+    // 버튼 클릭 시에는 기존에 보지 못했던 진정한 랜덤 명언 제공 (저장하지 않음, 일회성)
     setQuote(null);
     setTimeout(() => {
-      // 2. 버튼 클릭 시에는 기존에 보지 못했던 진정한 랜덤 명언 제공
       setQuote(getRandomQuote(allQuotes));
     }, 100);
   };
 
-  // 마운트 전(서버 렌더링 시점)에는 Hydration Mismatch를 막기 위해
-  // 레이아웃이 동일한 빈 화면(스켈레톤)을 렌더링합니다.
-  if (!isHydrated) {
+  // 로딩 중이거나 마운트 전에는 레이아웃이 동일한 빈 화면(스켈레톤)을 렌더링
+  if (!isHydrated || isLoading) {
     return <main className="flex-1 flex flex-col items-center justify-center min-h-screen bg-[#F9F6F0]" />;
   }
 
